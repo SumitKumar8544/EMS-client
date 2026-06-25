@@ -14,7 +14,7 @@ function App() {
   const [selectedDepartment, setSelectedDepartment] = useState("");
   const [darkMode, setDarkMode] = useState(false);
 
-  const API_URL = "http://localhost:5100/employees";
+  const API_URL = "https://ems-server-3ss2.onrender.com/employees";
 
   // FETCH EMPLOYEES
   const getEmployees = async () => {
